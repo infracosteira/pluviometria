@@ -223,9 +223,8 @@ function App() {
                 </Text>
               </HStack>
               <Text fontSize="xs" color="#e2e8f0" lineHeight="short">
-                Apoio e fomento do <strong>Programa Cientista Chefe</strong>, <strong>FUNCAP</strong> e{" "}
-                <strong>SEDUC</strong> em parceria com a <strong>UFC</strong>, <strong>UNILAB</strong>,{" "}
-                <strong>IFCE</strong> e <strong>UECE</strong>.
+                Apoio e fomento do <strong>Programa Cientista Chefe</strong> e <strong>FUNCAP</strong>
+                em parceria com a <strong>UFC</strong>, <strong>UNILAB</strong>, <strong>IFCE</strong> e <strong>UECE</strong>.
               </Text>
             </Box>
           </Flex>

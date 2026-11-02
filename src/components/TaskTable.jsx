@@ -576,11 +576,10 @@ const TaskTable = () => {
             boxShadow="0 2px 8px rgba(13, 148, 136, 0.25)"
             _hover={{ transform: "translateY(-1px)", boxShadow: "0 4px 12px rgba(13, 148, 136, 0.35)" }}
             onClick={() => {
-              const fileUrl =
-                "https://github.com/infracosteira/pluviometria/raw/main/data/todos_os_postos.rar";
+              const fileUrl = "https://tcc-funceme-gold-3ewrs4.s3.us-east-1.amazonaws.com/gold/todos_os_postos.zip";
               const link = document.createElement("a");
               link.href = fileUrl;
-              link.download = "todos_os_postos.rar";
+              link.download = "todos_os_postos.zip";
               link.click();
               toast({
                 title: "Download iniciado",
@@ -631,9 +630,8 @@ const TaskTable = () => {
                       <Box
                         onMouseDown={header.getResizeHandler()}
                         onTouchStart={header.getResizeHandler()}
-                        className={`resizer ${
-                          header.column.getIsResizing() ? "isResizing" : ""
-                        }`}
+                        className={`resizer ${header.column.getIsResizing() ? "isResizing" : ""
+                          }`}
                         onClick={(e) => e.stopPropagation()}
                       />
                     </Box>
